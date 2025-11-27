@@ -1,0 +1,19 @@
+[
+  {
+    "id": "evt-1",
+    "title": "Science Fair 2025",
+    "date": "2025-12-05",
+    "time": "08:00",
+    "location": "Main Gym",
+    "description": "Final judging and exhibit of student research outputs."
+  },
+  {
+    "id": "evt-2",
+    "title": "Holiday Program",
+    "date": "2025-12-20",
+    "time": "14:00",
+    "location": "Auditorium",
+    "description": "Presentation numbers from all grade levels."
+  }
+]
+

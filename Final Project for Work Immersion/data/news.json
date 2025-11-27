@@ -1,0 +1,17 @@
+[
+  {
+    "id": "news-1",
+    "title": "Robotics Team Wins Regional Meet",
+    "content": "The SENHS robotics team placed first at the 2025 Regional STEAM Cup.",
+    "date": "2025-11-20",
+    "category": "Achievements"
+  },
+  {
+    "id": "news-2",
+    "title": "Library Receives 200 New Books",
+    "content": "A new collection of reference materials is now available for students.",
+    "date": "2025-11-02",
+    "category": "Campus Life"
+  }
+]
+

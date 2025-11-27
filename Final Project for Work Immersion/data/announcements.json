@@ -1,0 +1,19 @@
+[
+  {
+    "id": "ann-1",
+    "title": "Quarter 2 Parent-Teacher Conference",
+    "content": "Parents are invited to meet teachers on December 15 at 3:00 PM in the covered court.",
+    "date": "2025-12-15",
+    "type": "general",
+    "pinned": true
+  },
+  {
+    "id": "ann-2",
+    "title": "Campus Clean-Up Drive",
+    "content": "Grade 10 students are scheduled for the clean-up drive on December 10.",
+    "date": "2025-12-10",
+    "type": "urgent",
+    "pinned": false
+  }
+]
+

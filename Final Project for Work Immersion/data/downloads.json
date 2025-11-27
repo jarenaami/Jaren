@@ -1,0 +1,17 @@
+[
+  {
+    "id": "file-1",
+    "name": "Request for Good Moral Certificate",
+    "description": "Fill out this form for certification requests.",
+    "url": "https://example.com/forms/good-moral.pdf",
+    "category": "Forms"
+  },
+  {
+    "id": "file-2",
+    "name": "Updated Academic Calendar",
+    "description": "Calendar for SY 2025-2026.",
+    "url": "https://example.com/forms/sy2025-calendar.pdf",
+    "category": "Schedules"
+  }
+]
+

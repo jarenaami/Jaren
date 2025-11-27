@@ -1,0 +1,24 @@
+[
+  {
+    "id": "staff-1",
+    "name": "Teacher Name One",
+    "role": "Department Head",
+    "department": "Subject Department",
+    "email": "teacher1@sanjacinto.edu.ph"
+  },
+  {
+    "id": "staff-2",
+    "name": "Teacher Name Two",
+    "role": "Class Adviser",
+    "department": "Grade Level",
+    "email": "teacher2@sanjacinto.edu.ph"
+  },
+  {
+    "id": "staff-3",
+    "name": "Teacher Name Three",
+    "role": "Support Staff",
+    "department": "Office/Unit",
+    "email": "teacher3@sanjacinto.edu.ph"
+  }
+]
+
